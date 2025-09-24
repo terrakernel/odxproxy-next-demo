@@ -1,0 +1,14 @@
+# Odoo instance
+# ODOO_URL="https://your-instance.odoo.com"
+# ODOO_DB="your-db"
+# ODOO_UID="user_id"
+# ODOO_API_KEY="odoo-api-key"
+# NEXT_PUBLIC_BASE_URL="your-nextjs-url"
+# ODX_API_KEY="odx-api-key"
+
+# Optional: pin specific POS config/payment method
+POS_CONFIG_ID=1
+POS_PAYMENT_METHOD_ID=1
+DEFAULT_LOCATION_ID=8
+PICKING_DATE_FIELD=scheduled_date
+ODX_TZ=Asia/Jakarta
